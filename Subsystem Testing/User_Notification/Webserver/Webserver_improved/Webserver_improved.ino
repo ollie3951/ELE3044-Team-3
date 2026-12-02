@@ -11,8 +11,8 @@ const char* mdnsName = "lifeplug";
 // Belfast time (GMT/BST with automatic daylight saving)
 const char* TZ_INFO = "GMT0BST,M3.5.0/1,M10.5.0";
 
-const int relayPin = 26;
-const bool RELAY_ACTIVE_LOW = true;
+const int relayPin = 0;
+const bool RELAY_ACTIVE_LOW = false;
 
 AsyncWebServer server(80);
 Preferences prefs;
